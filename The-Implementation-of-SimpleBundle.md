@@ -5,7 +5,7 @@ This patch is very simple, which is why it's called '**SimpleBundle**'.
 
 It uses AssetBundle (the traditional way to load assets in Unity), instead of the Addressable Asset (AA).
 
-In RMU, the AA is simply used for path mapping. If you want to load an asset, it helps you convert the path from something like '_Background/battlebacks1_fort_001.png_' to the full path like '_Assets\RPGMaker\Storage\Images\Background\Battle\01/battlebacks1_fort_001.png_'.
+In RMU, the AA is simply used for path mapping. If you want to load an asset, it helps you convert the path from something like '01/battlebacks1_fort_001.png_' to the full path like '_Assets\RPGMaker\Storage\Images\Background\Battle\01\battlebacks1_fort_001.png_'.
 
 But AA doesn't handle 20k+ files well in this scenario. There might be some setting tweaks that could solve the performance issues in aa, but I don't know because I don't like this package at all – it's too complex to set up and use.
 
@@ -30,7 +30,7 @@ Twitterに関するセキュリティの懸念についての質問に答えま�
 
 Unityでアセットをロードする伝統的な方法であるAssetBundleを使用し、Addressable Asset（AA）ではありません。
 
-RMUでは、AAは単にパスマッピングに使用されます。アセットをロードする場合、'Background/battlebacks1_fort_001.png'のようなパスを'Assets\RPGMaker\Storage\Images\Background\Battle\01/battlebacks1_fort_001.png'のような完全なパスに変換するのに役立ちます。
+RMUでは、AAは単にパスマッピングに使用されます。アセットをロードする場合、'01/battlebacks1_fort_001.png'のようなパスを'Assets\RPGMaker\Storage\Images\Background\Battle\01\battlebacks1_fort_001.png'のような完全なパスに変換するのに役立ちます。
 
 しかし、このシナリオではAAは20k以上のファイルをうまく扱うことができません。AAのパフォーマンス問題を解決できる設定の調整があるかもしれませんが、私はそのパッケージが一切好きではないのでわかりません - 設定や使用が複雑すぎます。
 
